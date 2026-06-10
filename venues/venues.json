@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "rosecliff",
+    "canonical_name": "Rosecliff",
+    "aliases": ["Rosecliff Mansion", "Rosecliff Newport"],
+    "ownership_type": "nonprofit",
+    "domains": ["newportmansions.org"],
+    "tier": 1
+  },
+  {
+    "slug": "castle-hill-inn",
+    "canonical_name": "Castle Hill Inn",
+    "aliases": ["Castle Hill", "Castle Hill Newport"],
+    "ownership_type": "private",
+    "domains": ["castlehillinn.com"],
+    "tier": 1
+  },
+  {
+    "slug": "belle-mer",
+    "canonical_name": "Belle Mer",
+    "aliases": ["Belle Mer Newport", "Longwood Belle Mer", "Belle Mer Goat Island"],
+    "ownership_type": "private",
+    "domains": ["bellemer.com", "longwoodvenues.com"],
+    "tier": 1
+  },
+  {
+    "slug": "oceancliff",
+    "canonical_name": "OceanCliff",
+    "aliases": ["Ocean Cliff", "OceanCliff Hotel", "OceanCliff Hotel & Resort"],
+    "ownership_type": "private",
+    "domains": ["oceancliff.com"],
+    "tier": 1
+  },
+  {
+    "slug": "glen-manor-house",
+    "canonical_name": "Glen Manor House",
+    "aliases": ["Glen Manor", "Glen Manor House Portsmouth"],
+    "ownership_type": "municipal",
+    "domains": ["glenmanorhouse.com"],
+    "tier": 2
+  },
+  {
+    "slug": "eisenhower-house",
+    "canonical_name": "Eisenhower House",
+    "aliases": ["Eisenhower House Newport", "Ike's Summer White House"],
+    "ownership_type": "state",
+    "domains": ["eisenhowerhouse.com"],
+    "tier": 2
+  },
+  {
+    "slug": "fort-adams",
+    "canonical_name": "Fort Adams",
+    "aliases": ["Fort Adams State Park", "Fort Adams Trust"],
+    "ownership_type": "state",
+    "domains": ["fortadams.org"],
+    "tier": 2
+  },
+  {
+    "slug": "the-elms",
+    "canonical_name": "The Elms",
+    "aliases": ["The Elms Mansion", "Elms"],
+    "ownership_type": "nonprofit",
+    "domains": ["newportmansions.org"],
+    "tier": 2
+  },
+  {
+    "slug": "marble-house",
+    "canonical_name": "Marble House",
+    "aliases": ["Marble House Mansion", "Marble House Newport"],
+    "ownership_type": "nonprofit",
+    "domains": ["newportmansions.org"],
+    "tier": 2
+  },
+  {
+    "slug": "the-chanler",
+    "canonical_name": "The Chanler at Cliff Walk",
+    "aliases": ["The Chanler", "Chanler", "Chanler at Cliff Walk"],
+    "ownership_type": "private",
+    "domains": ["thechanler.com"],
+    "tier": 3
+  },
+  {
+    "slug": "the-vanderbilt",
+    "canonical_name": "The Vanderbilt, Auberge Resorts Collection",
+    "aliases": ["The Vanderbilt", "The Vanderbilt Auberge", "Vanderbilt Grace", "Vanderbilt Newport"],
+    "ownership_type": "private",
+    "domains": ["aubergeresorts.com", "vanderbiltgrace.com"],
+    "tier": 3
+  },
+  {
+    "slug": "hotel-viking",
+    "canonical_name": "Hotel Viking",
+    "aliases": ["The Hotel Viking", "Hotel Viking Newport"],
+    "ownership_type": "private",
+    "domains": ["hotelviking.com"],
+    "tier": 3
+  },
+  {
+    "slug": "newport-harbor-island-resort",
+    "canonical_name": "Newport Harbor Island Resort",
+    "aliases": ["Gurney's Newport Resort & Marina", "Gurney's Newport", "Hyatt Regency Newport"],
+    "ownership_type": "private",
+    "domains": ["newportharborislandresort.com", "gurneysresorts.com", "hyattregencynewport.com"],
+    "tier": 3
+  },
+  {
+    "slug": "newport-beach-house",
+    "canonical_name": "Newport Beach House",
+    "aliases": ["Newport Beach House Middletown", "Longwood Newport Beach House"],
+    "ownership_type": "private",
+    "domains": ["newportbeachhouse.com", "longwoodvenues.com"],
+    "tier": 3
+  },
+  {
+    "slug": "the-bohlin",
+    "canonical_name": "The Bohlin",
+    "aliases": ["Bohlin", "The Bohlin Newport"],
+    "ownership_type": "private",
+    "domains": ["thebohlin.com"],
+    "tier": 4
+  },
+  {
+    "slug": "regatta-place",
+    "canonical_name": "Regatta Place",
+    "aliases": ["Regatta Place Goat Island", "Regatta Place Newport"],
+    "ownership_type": "private",
+    "domains": ["regattaplace.com"],
+    "tier": 4
+  },
+  {
+    "slug": "gardiner-house",
+    "canonical_name": "Gardiner House",
+    "aliases": ["The Gardiner House", "Gardiner House Newport"],
+    "ownership_type": "private",
+    "domains": ["gardinerhouse.com"],
+    "tier": 4
+  },
+  {
+    "slug": "ochre-court",
+    "canonical_name": "Ochre Court",
+    "aliases": ["Ochre Court Salve Regina", "Salve Regina Ochre Court"],
+    "ownership_type": "university",
+    "domains": ["salve.edu"],
+    "tier": 4
+  }
+]
